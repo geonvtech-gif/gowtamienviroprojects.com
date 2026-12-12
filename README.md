@@ -1,63 +1,85 @@
-# GOWTAMI ENVIRO PROJECTS (GEP)
+GOWTAMI ENVIRO PROJECTS
 
-### Environmental Engineering & Pollution Control Consultancy
+Environmental Engineering & Wastewater Treatment Solutions
 
-**Location:** Kakinada, Andhra Pradesh, India\
-**Established:** 2011
+Website: https://gowtamienviroprojects.netlify.app/
 
-## About Us
+Location: Kakinada, Andhra Pradesh, India
 
-Gowtami Enviro Projects is an environmental consultancy providing
-environmental engineering, water and wastewater treatment, air pollution
-control, and environmental regulatory consultancy services.
+About Us
 
-## Our Services
+GOWTAMI ENVIRO PROJECTS is an environmental engineering and consultancy firm providing practical solutions for industrial wastewater treatment, sewage treatment, water management and air pollution control.
 
--   Effluent Treatment Plants (ETP): design, construction,
-    commissioning, and troubleshooting
--   Sewage Treatment Plants (STP)
--   Reverse Osmosis (RO) and water treatment systems
--   Air pollution control systems, including wet scrubbers, bag filters,
-    and cyclone dust collectors
--   Environmental regulatory consultancy
--   Consent for Establishment (CFE) and Consent for Operation (CFO)
-    application support
--   Environmental compliance, Environment Statements, and Environmental
-    Management Plans (EMP)
--   Operation, maintenance, and annual maintenance support (AMC)
+We support projects from engineering and design through construction, commissioning, troubleshooting, modification and upgradation.
 
-## Website Features
+Our Services
 
--   Company profile and introduction
--   Environmental engineering services
--   Project and sector information
--   Contact and enquiry section
+Effluent Treatment Plants (ETP)
 
-## Technologies Used
+Sewage Treatment Plants (STP)
 
--   HTML5
--   CSS3
--   JavaScript
+Wastewater Treatment and Recycling
 
-## How to View the Website
+RO and Water Treatment Systems
 
-1.  Download or clone this repository to your computer.
-2.  Open the project folder in Visual Studio Code.
-3.  Open `index.html` in a browser, or use the VS Code Live Server
-    extension.
+MBBR, SBR, MBR and ASP Technologies
 
-## Important Note
+Air Pollution Control Systems
 
-The website enquiry form may display a demonstration confirmation during
-local testing. Enquiries are not stored or emailed unless a
-form-processing service has been connected and tested.
+ETP/STP Commissioning and Troubleshooting
 
-## Contact
+Plant Modification and Upgradation
 
-**GOWTAMI ENVIRO PROJECTS**\
+PCB CFE/CFO Consultancy and Compliance Support
+
+Operation and Maintenance Support (AMC)
+
+Industries Served
+
+Seafood and Food Processing
+
+Rice Mills
+
+Hospitals and Healthcare Institutions
+
+Pharmaceutical and Chemical Industries
+
+Automobile Workshops
+
+Hotels and Commercial Establishments
+
+Manufacturing Industries
+
+Technologies
+
+Activated Sludge Process (ASP)
+
+Moving Bed Biofilm Reactor (MBBR)
+
+Sequencing Batch Reactor (SBR)
+
+Membrane Bioreactor (MBR)
+
+Reverse Osmosis (RO)
+
+Ultrafiltration (UF)
+
+Contact
+
+GOWTAMI ENVIRO PROJECTS
+
 Kakinada, Andhra Pradesh, India
 
-------------------------------------------------------------------------
+Phone: 9603281345
 
-*This README describes the project. Update the contact details and
-website URL here when the final public website is ready.*
+Phone: 7075921234
+
+Email: gepkkd1@gmail.com
+
+Email: gepworks@gmail.com
+
+Website Repository
+
+This repository contains the HTML, CSS, JavaScript and image assets used for the GOWTAMI ENVIRO PROJECTS website.
+
+© 2026 GOWTAMI ENVIRO PROJECTS. All Rights Reserved.
