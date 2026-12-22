@@ -2,7 +2,7 @@ GOWTAMI ENVIRO PROJECTS
 
 Environmental Engineering & Wastewater Treatment Solutions
 
-Website: https://gowtamienviroprojects.netlify.app/
+Website: Website: https://gowtamienviroprojects.com/
 
 Location: Kakinada, Andhra Pradesh, India
 
